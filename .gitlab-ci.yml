@@ -1,0 +1,13 @@
+image: python:3.12
+
+stages:
+  - build
+  - test
+
+build:
+  script:
+    - python --version
+
+test:
+  script:
+    - python app.py
